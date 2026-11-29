@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:48:14.637684+00:00",
+ "generated": "2026-11-29T16:40:40.265697+00:00",
  "items": [
   {
    "id": "5084671fc64d",
@@ -1246,78 +1246,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-02T09:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fb4eeae5b207",
-   "ts": "2026-10-30T16:10:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Philip R. Lane: AI adoption in Europe",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
-   "sources": [
-    {
-     "id": "fb4eeae5b207",
-     "title": "Philip R. Lane: AI adoption in Europe",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-10-30T16:10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a664ad024dba",
-   "ts": "2026-10-30T14:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html",
-   "sources": [
-    {
-     "id": "a664ad024dba",
-     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-10-30T14:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e362e4d7ebda",
-   "ts": "2026-10-30T09:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Results of the ECB Survey of Professional Forecasters for the fourth quarter of 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261030~e92c3c838c.en.html",
-   "sources": [
-    {
-     "id": "e362e4d7ebda",
-     "title": "Results of the ECB Survey of Professional Forecasters for the fourth quarter of 2026",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261030~e92c3c838c.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-10-30T09:00:00+00:00"
     }
    ]
   }
