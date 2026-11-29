@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:38:49.610792+00:00",
+ "generated": "2026-11-29T00:12:17.496213+00:00",
  "items": [
   {
    "id": "5084671fc64d",
@@ -1318,30 +1318,6 @@
      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261030~e92c3c838c.en.html",
      "source": "European Central Bank",
      "ts": "2026-10-30T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d5f01f9dd738",
-   "ts": "2026-10-29T20:30:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
-   "sources": [
-    {
-     "id": "d5f01f9dd738",
-     "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-10-29T20:30:00+00:00"
     }
    ]
   }
