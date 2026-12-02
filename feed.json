@@ -1,6 +1,85 @@
 {
- "generated": "2026-12-01T06:25:00.802450+00:00",
+ "generated": "2026-12-02T03:17:41.041981+00:00",
  "items": [
+  {
+   "id": "cbcaa1ffd117",
+   "ts": "2026-12-01T21:00:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "sources": [
+    {
+     "id": "cbcaa1ffd117",
+     "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-01T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3cf2491e2149",
+   "ts": "2026-12-01T13:17:16+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "sources": [
+    {
+     "id": "3cf2491e2149",
+     "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+     "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+     "source": "Bank of England",
+     "ts": "2026-12-01T13:17:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8e25340424e",
+   "ts": "2026-12-01T08:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 58,
+   "title": "Piero Cipollone: Interview with The Banker",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "sources": [
+    {
+     "id": "d8e25340424e",
+     "title": "Piero Cipollone: Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-01T08:00:00+00:00"
+    },
+    {
+     "id": "2bbfa26bc9b5",
+     "title": "Piero Cipollone: Interview with The Asian Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-11-30T10:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "cab1d3303d16",
    "ts": "2026-11-30T14:30:00+00:00",
