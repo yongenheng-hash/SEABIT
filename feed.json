@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:51:40.226462+00:00",
+ "generated": "2026-12-04T03:50:41.295884+00:00",
  "items": [
   {
    "id": "26242aca0939",
@@ -1421,78 +1421,6 @@
      "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
      "source": "Bank of England",
      "ts": "2026-11-04T14:51:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c244f5f62d65",
-   "ts": "2026-11-04T00:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "labour",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
-   "sources": [
-    {
-     "id": "c244f5f62d65",
-     "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-04T00:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b12ce0cca21b",
-   "ts": "2026-11-03T10:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "growth",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
-   "sources": [
-    {
-     "id": "b12ce0cca21b",
-     "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
-     "source": "Bank of England",
-     "ts": "2026-11-03T10:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bb2528aa26ab",
-   "ts": "2026-11-03T03:30:00+00:00",
-   "source": "Reserve Bank of Australia",
-   "region": "Global",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 40,
-   "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-   "sources": [
-    {
-     "id": "bb2528aa26ab",
-     "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-     "source": "Reserve Bank of Australia",
-     "ts": "2026-11-03T03:30:00+00:00"
     }
    ]
   }
