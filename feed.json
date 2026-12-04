@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-04T13:51:02.109067+00:00",
+ "generated": "2026-12-04T21:46:32.250985+00:00",
  "items": [
+  {
+   "id": "5c685d9e5389",
+   "ts": "2026-12-04T21:30:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "sources": [
+    {
+     "id": "5c685d9e5389",
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-04T21:30:00+00:00"
+    }
+   ]
+  },
   {
    "id": "107afbc3ab7a",
    "ts": "2026-12-04T13:00:00+00:00",
@@ -1469,30 +1493,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-05T07:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e8d32c587300",
-   "ts": "2026-11-04T14:51:45+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
-   "sources": [
-    {
-     "id": "e8d32c587300",
-     "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-     "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
-     "source": "Bank of England",
-     "ts": "2026-11-04T14:51:45+00:00"
     }
    ]
   }
