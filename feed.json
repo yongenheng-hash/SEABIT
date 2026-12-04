@@ -1,6 +1,78 @@
 {
- "generated": "2026-12-04T03:50:41.295884+00:00",
+ "generated": "2026-12-04T13:51:02.109067+00:00",
  "items": [
+  {
+   "id": "107afbc3ab7a",
+   "ts": "2026-12-04T13:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "fiscal",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "sources": [
+    {
+     "id": "107afbc3ab7a",
+     "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+     "source": "European Central Bank",
+     "ts": "2026-12-04T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f9c151ac1f86",
+   "ts": "2026-12-04T12:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+   "sources": [
+    {
+     "id": "f9c151ac1f86",
+     "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+     "source": "Bank of England",
+     "ts": "2026-12-04T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "056bd101c536",
+   "ts": "2026-12-04T08:15:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "sources": [
+    {
+     "id": "056bd101c536",
+     "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-04T08:15:00+00:00"
+    }
+   ]
+  },
   {
    "id": "26242aca0939",
    "ts": "2026-12-02T17:30:00+00:00",
