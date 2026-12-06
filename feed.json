@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:46:19.203020+00:00",
+ "generated": "2026-12-06T02:00:27.461207+00:00",
  "items": [
   {
    "id": "5c685d9e5389",
@@ -1373,30 +1373,6 @@
      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-06T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eb04520f63a6",
-   "ts": "2026-11-05T23:45:00+00:00",
-   "source": "Reserve Bank of Australia",
-   "region": "Global",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 40,
-   "title": "Designation of Prosegur Australia Pty Ltd under the Cash Distribution Framework Act 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-31.html",
-   "sources": [
-    {
-     "id": "eb04520f63a6",
-     "title": "Designation of Prosegur Australia Pty Ltd under the Cash Distribution Framework Act 2026",
-     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-31.html",
-     "source": "Reserve Bank of Australia",
-     "ts": "2026-11-05T23:45:00+00:00"
     }
    ]
   }
