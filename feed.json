@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:11:04.251994+00:00",
+ "generated": "2026-12-07T23:55:53.274021+00:00",
  "items": [
   {
    "id": "28e507c0eb59",
@@ -18,7 +18,7 @@
    "sources": [
     {
      "id": "28e507c0eb59",
-     "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+     "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
      "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
      "source": "Bank of England",
      "ts": "2026-12-07T08:30:00+00:00"
@@ -1349,30 +1349,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-09T21:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "71240352f25b",
-   "ts": "2026-11-07T14:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Christine Lagarde: Interview with Yomiuri Shimbun",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
-   "sources": [
-    {
-     "id": "71240352f25b",
-     "title": "Christine Lagarde: Interview with Yomiuri Shimbun",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-07T14:00:00+00:00"
     }
    ]
   }
