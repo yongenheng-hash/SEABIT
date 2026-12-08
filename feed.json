@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-07T23:55:53.274021+00:00",
+ "generated": "2026-12-08T09:45:06.021670+00:00",
  "items": [
+  {
+   "id": "635da17e8575",
+   "ts": "2026-12-08T07:30:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "sources": [
+    {
+     "id": "635da17e8575",
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-08T07:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae0463e58c4d",
+   "ts": "2026-12-08T04:30:00+00:00",
+   "source": "Reserve Bank of Australia",
+   "region": "Global",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 40,
+   "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+   "sources": [
+    {
+     "id": "ae0463e58c4d",
+     "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+     "source": "Reserve Bank of Australia",
+     "ts": "2026-12-08T04:30:00+00:00"
+    }
+   ]
+  },
   {
    "id": "28e507c0eb59",
    "ts": "2026-12-07T08:30:00+00:00",
