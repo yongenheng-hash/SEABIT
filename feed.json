@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-09T21:29:03.016722+00:00",
+ "generated": "2026-12-10T09:54:00.906602+00:00",
  "items": [
+  {
+   "id": "2985d3a1b581",
+   "ts": "2026-12-10T07:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "sources": [
+    {
+     "id": "2985d3a1b581",
+     "title": "Frank Elderson: Interview with Milano Finanza",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-10T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "57b9f8a8d975",
+   "ts": "2026-12-10T05:45:00+00:00",
+   "source": "Reserve Bank of Australia",
+   "region": "Global",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 40,
+   "title": "Appointments to the Payments System Board",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+   "sources": [
+    {
+     "id": "57b9f8a8d975",
+     "title": "Appointments to the Payments System Board",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+     "source": "Reserve Bank of Australia",
+     "ts": "2026-12-10T05:45:00+00:00"
+    }
+   ]
+  },
   {
    "id": "7d236629684d",
    "ts": "2026-12-09T19:00:00+00:00",
