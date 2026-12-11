@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-10T09:54:00.906602+00:00",
+ "generated": "2026-12-11T02:59:30.609557+00:00",
  "items": [
+  {
+   "id": "9e93363e538c",
+   "ts": "2026-12-10T16:45:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "sources": [
+    {
+     "id": "9e93363e538c",
+     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-10T16:45:00+00:00"
+    }
+   ]
+  },
   {
    "id": "2985d3a1b581",
    "ts": "2026-12-10T07:00:00+00:00",
@@ -1469,78 +1493,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-12T16:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "380ce0e2b072",
-   "ts": "2026-11-10T16:45:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
-   "sources": [
-    {
-     "id": "380ce0e2b072",
-     "title": "Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-10T16:45:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "53de14903613",
-   "ts": "2026-11-10T14:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Piero Cipollone: Cash and the digital euro: two sides of the same coin",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html",
-   "sources": [
-    {
-     "id": "53de14903613",
-     "title": "Piero Cipollone: Cash and the digital euro: two sides of the same coin",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-10T14:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "05b2880fa0f0",
-   "ts": "2026-11-10T12:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
-   "sources": [
-    {
-     "id": "05b2880fa0f0",
-     "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
-     "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
-     "source": "Bank of England",
-     "ts": "2026-11-10T12:00:00+00:00"
     }
    ]
   }
