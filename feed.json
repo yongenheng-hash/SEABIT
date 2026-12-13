@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:08:53.961954+00:00",
+ "generated": "2026-12-13T16:22:42.586505+00:00",
  "items": [
   {
    "id": "d0d0930caf4f",
@@ -1421,54 +1421,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-13T21:15:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9d84fa0dc040",
-   "ts": "2026-11-13T09:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
-   "sources": [
-    {
-     "id": "9d84fa0dc040",
-     "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
-     "source": "Bank of England",
-     "ts": "2026-11-13T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b0a1c9bf225c",
-   "ts": "2026-11-13T07:20:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Isabel Schnabel: Made in Europe",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261113~3883f1f187.en.html",
-   "sources": [
-    {
-     "id": "b0a1c9bf225c",
-     "title": "Isabel Schnabel: Made in Europe",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261113~3883f1f187.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-13T07:20:00+00:00"
     }
    ]
   }
