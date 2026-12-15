@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-14T06:37:09.850837+00:00",
+ "generated": "2026-12-15T03:06:08.336596+00:00",
  "items": [
+  {
+   "id": "21526084bf38",
+   "ts": "2026-12-14T16:40:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "ECB selects design for new euro banknotes",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "sources": [
+    {
+     "id": "21526084bf38",
+     "title": "ECB selects design for new euro banknotes",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-14T16:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "670f12dcc938",
+   "ts": "2026-12-14T15:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "sources": [
+    {
+     "id": "670f12dcc938",
+     "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-14T15:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "d0d0930caf4f",
    "ts": "2026-12-11T16:00:00+00:00",
