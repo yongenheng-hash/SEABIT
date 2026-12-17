@@ -1,6 +1,126 @@
 {
- "generated": "2026-12-17T07:42:25.419598+00:00",
+ "generated": "2026-12-17T14:49:45.549508+00:00",
  "items": [
+  {
+   "id": "0e2da7c80598",
+   "ts": "2026-12-17T14:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "sources": [
+    {
+     "id": "0e2da7c80598",
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-17T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a918da5c0ce0",
+   "ts": "2026-12-17T13:15:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Monetary policy decisions",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "sources": [
+    {
+     "id": "a918da5c0ce0",
+     "title": "Monetary policy decisions",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-17T13:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9c5d63b510e6",
+   "ts": "2026-12-17T12:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "sources": [
+    {
+     "id": "9c5d63b510e6",
+     "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-17T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f1bd03f87df",
+   "ts": "2026-12-17T12:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "inflation",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "sources": [
+    {
+     "id": "9f1bd03f87df",
+     "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+     "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-17T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78158eefa30e",
+   "ts": "2026-12-17T12:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Monetary Policy Committee dates for 2028",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "sources": [
+    {
+     "id": "78158eefa30e",
+     "title": "Monetary Policy Committee dates for 2028",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+     "source": "Bank of England",
+     "ts": "2026-12-17T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "6df8b9ca67cf",
    "ts": "2026-12-16T14:30:00+00:00",
