@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-17T19:29:46.192521+00:00",
+ "generated": "2026-12-17T22:59:15.901416+00:00",
  "items": [
+  {
+   "id": "b4314e635f40",
+   "ts": "2026-12-17T20:30:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "sources": [
+    {
+     "id": "b4314e635f40",
+     "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-17T20:30:00+00:00"
+    }
+   ]
+  },
   {
    "id": "657db3d308b5",
    "ts": "2026-12-17T16:00:00+00:00",
@@ -90,7 +114,7 @@
    "sources": [
     {
      "id": "0e2da7c80598",
-     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
      "source": "European Central Bank",
      "ts": "2026-12-17T14:00:00+00:00"
