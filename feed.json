@@ -1,6 +1,78 @@
 {
- "generated": "2026-12-17T14:49:45.549508+00:00",
+ "generated": "2026-12-17T19:29:46.192521+00:00",
  "items": [
+  {
+   "id": "657db3d308b5",
+   "ts": "2026-12-17T16:00:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "sources": [
+    {
+     "id": "657db3d308b5",
+     "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-17T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8bfcff3c6858",
+   "ts": "2026-12-17T16:00:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "sources": [
+    {
+     "id": "8bfcff3c6858",
+     "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-17T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92426dad69cd",
+   "ts": "2026-12-17T15:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "sources": [
+    {
+     "id": "92426dad69cd",
+     "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-17T15:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "0e2da7c80598",
    "ts": "2026-12-17T14:00:00+00:00",
@@ -1541,30 +1613,6 @@
      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-18T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8481a1d7c53f",
-   "ts": "2026-11-17T18:30:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-   "sources": [
-    {
-     "id": "8481a1d7c53f",
-     "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-     "source": "European Central Bank",
-     "ts": "2026-11-17T18:30:00+00:00"
     }
    ]
   }
