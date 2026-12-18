@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:33:14.297469+00:00",
+ "generated": "2026-12-18T20:16:23.038162+00:00",
  "items": [
   {
    "id": "69c4640e8d55",
@@ -1637,30 +1637,6 @@
      "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
      "source": "Bank of England",
      "ts": "2026-11-19T07:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dbea10a75a84",
-   "ts": "2026-11-18T19:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "sources": [
-    {
-     "id": "dbea10a75a84",
-     "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-18T19:00:00+00:00"
     }
    ]
   }
