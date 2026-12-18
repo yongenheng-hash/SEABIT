@@ -1,6 +1,78 @@
 {
- "generated": "2026-12-18T08:35:41.771156+00:00",
+ "generated": "2026-12-18T15:33:14.297469+00:00",
  "items": [
+  {
+   "id": "69c4640e8d55",
+   "ts": "2026-12-18T14:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "sources": [
+    {
+     "id": "69c4640e8d55",
+     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-18T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31a0f67b9a2d",
+   "ts": "2026-12-18T10:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "sources": [
+    {
+     "id": "31a0f67b9a2d",
+     "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+     "source": "Bank of England",
+     "ts": "2026-12-18T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6f01335ae08c",
+   "ts": "2026-12-18T09:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "labour",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "sources": [
+    {
+     "id": "6f01335ae08c",
+     "title": "ECB wage tracker at 2.7% in 2027",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-18T09:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "b4314e635f40",
    "ts": "2026-12-17T20:30:00+00:00",
@@ -1589,54 +1661,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-18T19:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f3082e5740a6",
-   "ts": "2026-11-18T09:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Boris Vujčić: Financial Stability Review - November 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "sources": [
-    {
-     "id": "f3082e5740a6",
-     "title": "Boris Vujčić: Financial Stability Review - November 2026",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-     "source": "European Central Bank",
-     "ts": "2026-11-18T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dcfaa3a193e2",
-   "ts": "2026-11-18T09:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "fiscal",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-   "sources": [
-    {
-     "id": "dcfaa3a193e2",
-     "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-18T09:00:00+00:00"
     }
    ]
   }
