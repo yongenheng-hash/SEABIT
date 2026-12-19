@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:38:53.480464+00:00",
+ "generated": "2026-12-19T09:49:41.033911+00:00",
  "items": [
   {
    "id": "69c4640e8d55",
@@ -1589,54 +1589,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-19T16:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3e0ac5bced96",
-   "ts": "2026-11-19T08:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-   "sources": [
-    {
-     "id": "3e0ac5bced96",
-     "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-     "source": "Bank of England",
-     "ts": "2026-11-19T08:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2d9adea4acff",
-   "ts": "2026-11-19T07:30:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-   "sources": [
-    {
-     "id": "2d9adea4acff",
-     "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-     "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-     "source": "Bank of England",
-     "ts": "2026-11-19T07:30:00+00:00"
     }
    ]
   }
