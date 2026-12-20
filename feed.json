@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:59:56.019101+00:00",
+ "generated": "2026-12-20T17:39:50.873673+00:00",
  "items": [
   {
    "id": "69c4640e8d55",
@@ -1517,30 +1517,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-20T21:15:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "62496b2db133",
-   "ts": "2026-11-20T15:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "sources": [
-    {
-     "id": "62496b2db133",
-     "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-20T15:00:00+00:00"
     }
    ]
   }
