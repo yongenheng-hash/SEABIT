@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:49:14.191323+00:00",
+ "generated": "2026-12-20T12:59:56.019101+00:00",
  "items": [
   {
    "id": "69c4640e8d55",
@@ -1541,30 +1541,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-20T15:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5a2f925a88ec",
-   "ts": "2026-11-20T08:30:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Christine Lagarde: Acting in time",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-   "sources": [
-    {
-     "id": "5a2f925a88ec",
-     "title": "Christine Lagarde: Acting in time",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-20T08:30:00+00:00"
     }
    ]
   }
