@@ -1,6 +1,78 @@
 {
- "generated": "2026-12-21T05:59:57.205632+00:00",
+ "generated": "2026-12-21T14:53:18.839496+00:00",
  "items": [
+  {
+   "id": "462ec4034e1b",
+   "ts": "2026-12-21T11:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "sources": [
+    {
+     "id": "462ec4034e1b",
+     "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-21T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6f91ca6b1bbd",
+   "ts": "2026-12-21T11:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "sources": [
+    {
+     "id": "6f91ca6b1bbd",
+     "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-21T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "04e12cdd669f",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "policy",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "sources": [
+    {
+     "id": "04e12cdd669f",
+     "title": "Philip R. Lane: The December 2026 monetary policy decision",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+     "source": "European Central Bank",
+     "ts": "2026-12-21T00:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "69c4640e8d55",
    "ts": "2026-12-18T14:00:00+00:00",
