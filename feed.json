@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:00:09.726737+00:00",
+ "generated": "2026-12-21T00:19:40.151104+00:00",
  "items": [
   {
    "id": "69c4640e8d55",
@@ -1493,30 +1493,6 @@
      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
      "source": "Bank of England",
      "ts": "2026-11-23T10:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "137217fbade8",
-   "ts": "2026-11-20T21:15:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "sources": [
-    {
-     "id": "137217fbade8",
-     "title": "Federal Reserve announces College Fed Challenge winners",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-20T21:15:00+00:00"
     }
    ]
   }
