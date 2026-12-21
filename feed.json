@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-21T14:53:18.839496+00:00",
+ "generated": "2026-12-21T22:20:16.476449+00:00",
  "items": [
+  {
+   "id": "d531088ef6ed",
+   "ts": "2026-12-21T21:00:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "sources": [
+    {
+     "id": "d531088ef6ed",
+     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-21T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad42552bba19",
+   "ts": "2026-12-21T12:38:39+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "markets",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Minutes of the Money Market Committee meeting – December 2026",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "sources": [
+    {
+     "id": "ad42552bba19",
+     "title": "Minutes of the Money Market Committee meeting – December 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-21T12:38:39+00:00"
+    }
+   ]
+  },
   {
    "id": "462ec4034e1b",
    "ts": "2026-12-21T11:00:00+00:00",
