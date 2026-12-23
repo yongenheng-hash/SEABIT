@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-23T10:38:08.037452+00:00",
+ "generated": "2026-12-23T17:41:45.820486+00:00",
  "items": [
+  {
+   "id": "d8c70e020091",
+   "ts": "2026-12-23T14:00:00+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "fiscal",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "sources": [
+    {
+     "id": "d8c70e020091",
+     "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-23T14:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "c978cb5cbb85",
    "ts": "2026-12-22T09:10:00+00:00",
@@ -1565,30 +1589,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-24T11:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dd6e64bcc52a",
-   "ts": "2026-11-23T14:30:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Philip R. Lane: Climate change and monetary policy",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-   "sources": [
-    {
-     "id": "dd6e64bcc52a",
-     "title": "Philip R. Lane: Climate change and monetary policy",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-     "source": "European Central Bank",
-     "ts": "2026-11-23T14:30:00+00:00"
     }
    ]
   }
