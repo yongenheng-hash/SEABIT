@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:01:40.321526+00:00",
+ "generated": "2026-12-23T10:38:08.037452+00:00",
  "items": [
   {
    "id": "c978cb5cbb85",
@@ -1589,54 +1589,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
      "source": "European Central Bank",
      "ts": "2026-11-23T14:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "97aff51dc296",
-   "ts": "2026-11-23T10:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-   "sources": [
-    {
-     "id": "97aff51dc296",
-     "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-23T10:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1c4013d2aca8",
-   "ts": "2026-11-23T10:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-   "sources": [
-    {
-     "id": "1c4013d2aca8",
-     "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-     "source": "Bank of England",
-     "ts": "2026-11-23T10:00:00+00:00"
     }
    ]
   }
