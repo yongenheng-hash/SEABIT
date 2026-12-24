@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:58:54.963594+00:00",
+ "generated": "2026-12-24T21:53:02.454286+00:00",
  "items": [
   {
    "id": "a936c6afd891",
@@ -1541,30 +1541,6 @@
      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
      "source": "Bank of England",
      "ts": "2026-11-25T10:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "04af64fc022b",
-   "ts": "2026-11-24T19:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "sources": [
-    {
-     "id": "04af64fc022b",
-     "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-24T19:00:00+00:00"
     }
    ]
   }
