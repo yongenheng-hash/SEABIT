@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:46:03.221949+00:00",
+ "generated": "2026-12-24T16:58:54.963594+00:00",
  "items": [
   {
    "id": "a936c6afd891",
@@ -1565,54 +1565,6 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
      "source": "Federal Reserve",
      "ts": "2026-11-24T19:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "79075bc7d3bd",
-   "ts": "2026-11-24T16:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-   "sources": [
-    {
-     "id": "79075bc7d3bd",
-     "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-     "source": "Bank of England",
-     "ts": "2026-11-24T16:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4199d8f4bbf5",
-   "ts": "2026-11-24T11:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "sources": [
-    {
-     "id": "4199d8f4bbf5",
-     "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-24T11:00:00+00:00"
     }
    ]
   }
