@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-24T02:53:14.212600+00:00",
+ "generated": "2026-12-24T09:46:03.221949+00:00",
  "items": [
+  {
+   "id": "a936c6afd891",
+   "ts": "2026-12-24T07:00:00+00:00",
+   "source": "European Central Bank",
+   "region": "Euro area",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "sources": [
+    {
+     "id": "a936c6afd891",
+     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+     "source": "European Central Bank",
+     "ts": "2026-12-24T07:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "d8c70e020091",
    "ts": "2026-12-23T14:00:00+00:00",
