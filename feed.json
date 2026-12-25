@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:43:40.949311+00:00",
+ "generated": "2026-12-25T21:47:39.053539+00:00",
  "items": [
   {
    "id": "a936c6afd891",
@@ -1421,78 +1421,6 @@
      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
      "source": "Bank of England",
      "ts": "2026-11-26T10:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f0784a636c3b",
-   "ts": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "sources": [
-    {
-     "id": "f0784a636c3b",
-     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-25T20:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7486b0f51365",
-   "ts": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "sources": [
-    {
-     "id": "7486b0f51365",
-     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-11-25T20:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b1f3c3dc97c1",
-   "ts": "2026-11-25T17:30:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-   "sources": [
-    {
-     "id": "b1f3c3dc97c1",
-     "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-25T17:30:00+00:00"
     }
    ]
   }
