@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:18:09.270771+00:00",
+ "generated": "2026-12-25T16:43:40.949311+00:00",
  "items": [
   {
    "id": "a936c6afd891",
@@ -1493,54 +1493,6 @@
      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-25T17:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9ca6d694b651",
-   "ts": "2026-11-25T10:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "sources": [
-    {
-     "id": "9ca6d694b651",
-     "title": "Card payments edge past cash in shops; euro area consumers want both",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-25T10:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ec323e447ca2",
-   "ts": "2026-11-25T10:00:00+00:00",
-   "source": "Bank of England",
-   "region": "UK",
-   "topic": "growth",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Regulators implement growth-friendly securitisation reforms",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-   "sources": [
-    {
-     "id": "ec323e447ca2",
-     "title": "Regulators implement growth-friendly securitisation reforms",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-     "source": "Bank of England",
-     "ts": "2026-11-25T10:00:00+00:00"
     }
    ]
   }
