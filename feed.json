@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:45:07.404041+00:00",
+ "generated": "2026-12-27T16:46:16.229099+00:00",
  "items": [
   {
    "id": "a936c6afd891",
@@ -1277,30 +1277,6 @@
      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
      "source": "European Central Bank",
      "ts": "2026-11-28T08:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d7910a53402b",
-   "ts": "2026-11-27T14:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "policy",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "sources": [
-    {
-     "id": "d7910a53402b",
-     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-11-27T14:00:00+00:00"
     }
    ]
   }
