@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-29T10:21:49.691332+00:00",
+ "generated": "2026-12-29T18:11:45.152889+00:00",
  "items": [
+  {
+   "id": "889263e63d92",
+   "ts": "2026-12-29T09:52:26+00:00",
+   "source": "Bank of England",
+   "region": "UK",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "sources": [
+    {
+     "id": "889263e63d92",
+     "title": "Minutes of the Standards Advisory Panel - November 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+     "source": "Bank of England",
+     "ts": "2026-12-29T09:52:26+00:00"
+    }
+   ]
+  },
   {
    "id": "a936c6afd891",
    "ts": "2026-12-24T07:00:00+00:00",
