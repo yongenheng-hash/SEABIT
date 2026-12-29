@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-29T18:11:45.152889+00:00",
+ "generated": "2026-12-29T23:50:12.052382+00:00",
  "items": [
+  {
+   "id": "e94e2af9cdba",
+   "ts": "2026-12-29T19:00:00+00:00",
+   "source": "Federal Reserve",
+   "region": "US",
+   "topic": "research",
+   "bias": "unassessed",
+   "score": 50,
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "sum": "",
+   "why": "",
+   "extra": 0,
+   "also": [],
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "sources": [
+    {
+     "id": "e94e2af9cdba",
+     "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+     "source": "Federal Reserve",
+     "ts": "2026-12-29T19:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "889263e63d92",
    "ts": "2026-12-29T09:52:26+00:00",
