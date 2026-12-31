@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:55:53.286748+00:00",
+ "generated": "2026-12-31T21:42:21.330367+00:00",
  "items": [
   {
    "id": "8655541140e0",
@@ -1174,30 +1174,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
      "source": "European Central Bank",
      "ts": "2026-12-02T08:40:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cbcaa1ffd117",
-   "ts": "2026-12-01T21:00:00+00:00",
-   "source": "Federal Reserve",
-   "region": "US",
-   "topic": "research",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "sources": [
-    {
-     "id": "cbcaa1ffd117",
-     "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-     "source": "Federal Reserve",
-     "ts": "2026-12-01T21:00:00+00:00"
     }
    ]
   }
