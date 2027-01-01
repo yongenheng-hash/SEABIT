@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:22:01.528415+00:00",
+ "generated": "2027-01-01T09:59:23.769950+00:00",
  "items": [
   {
    "id": "8655541140e0",
@@ -1126,54 +1126,6 @@
      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
      "source": "European Central Bank",
      "ts": "2026-12-02T15:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c4b83845f5f4",
-   "ts": "2026-12-02T09:00:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "ECB publishes new digital euro progress report",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "sources": [
-    {
-     "id": "c4b83845f5f4",
-     "title": "ECB publishes new digital euro progress report",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-12-02T09:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2c2ab2c4f1e0",
-   "ts": "2026-12-02T08:40:00+00:00",
-   "source": "European Central Bank",
-   "region": "Euro area",
-   "topic": "markets",
-   "bias": "unassessed",
-   "score": 50,
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "sum": "",
-   "why": "",
-   "extra": 0,
-   "also": [],
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "sources": [
-    {
-     "id": "2c2ab2c4f1e0",
-     "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-     "source": "European Central Bank",
-     "ts": "2026-12-02T08:40:00+00:00"
     }
    ]
   }
